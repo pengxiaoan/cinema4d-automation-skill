@@ -1,0 +1,4 @@
+interface:
+  display_name: "C4D 看图与文字建模"
+  short_description: "根据参考图片或一句描述，在本机 Cinema 4D 中建模并生成可编辑工程和渲染预览"
+  default_prompt: "用 $cinema4d-automation 按我发的图片或描述，在本机 C4D 里建模并交付可编辑工程和渲染预览。"
